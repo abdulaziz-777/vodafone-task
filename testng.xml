@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Vodafone + API Combined Suite" verbose="1" parallel="false">
+
+    <!-- GUI BDD Tests -->
+    <test name="Vodafone eShop BDD Tests">
+        <classes>
+            <class name="vodafone.gui.bdd.runner.TestRunner"/>
+        </classes>
+    </test>
+
+    <!-- API Tests -->
+    <test name="JSONPlaceholder API Tests">
+        <classes>
+            <class name="jsonPlaceholder.api.tests.APITests"/>
+        </classes>
+    </test>
+
+</suite>
